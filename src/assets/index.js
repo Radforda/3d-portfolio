@@ -4,6 +4,7 @@ import creator from "./creator.png";
 import mobile from "./mobile.png";
 import web from "./web.png";
 import github from "./github.png";
+import demoicon from "./demoicon.png";
 import menu from "./menu.svg";
 import close from "./close.svg";
 
@@ -21,14 +22,15 @@ import tailwind from "./tech/tailwind.png";
 import typescript from "./tech/typescript.png";
 import threejs from "./tech/threejs.svg";
 
-import meta from "./company/meta.png";
-import shopify from "./company/shopify.png";
-import starbucks from "./company/starbucks.png";
-import tesla from "./company/tesla.png";
+import explorelearning from "./company/explorelearning.png";
+import dorsata from "./company/dorsata.webp";
+import hamiltonbeach from "./company/hamiltonbeach.png";
+import innovation from "./company/innovation.png";
 
-import carrent from "./carrent.png";
-import jobit from "./jobit.png";
-import tripguide from "./tripguide.png";
+import awesomepour from "./awesomepour.png";
+import froggizmo from "./froggizmo.png";
+import gravitysim from "./Gravitysim1.png";
+import acogprenatal from "./acogprenatal.png";
 
 export {
   logo,
@@ -37,6 +39,7 @@ export {
   mobile,
   web,
   github,
+  demoicon,
   menu,
   close,
   css,
@@ -52,11 +55,12 @@ export {
   tailwind,
   typescript,
   threejs,
-  meta,
-  shopify,
-  starbucks,
-  tesla,
-  carrent,
-  jobit,
-  tripguide,
+  explorelearning,
+  dorsata,
+  hamiltonbeach,
+  innovation,
+  awesomepour,
+  froggizmo,
+  gravitysim,
+  acogprenatal,
 };
